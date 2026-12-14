@@ -1,0 +1,19 @@
+
+# Archivos de compilación
+.gradle/
+build/
+**/build/
+
+# Configuración local
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración sensibles
+google-services.json
